@@ -38,11 +38,14 @@ self.addEventListener("fetch", e => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   const path = url.pathname.slice(new URL(self.registration.scope).pathname.length);
-  if (path.startsWith("downloads/")) return; // app downloads go straight to the website
-  if (req.mode === "navigate" || path === "" || path === "index.html") {
+  // App downloads and the big diagrams go straight to the website (the page keeps the diagrams
+  // it has shown in its own cache, so they open offline afterwards).
+  if (path.startsWith("downloads/") || path.startsWith("img/")) return;
+  if (path === "" || path === "index.html") {
     e.respondWith(networkFirst(e, new Request("./", { cache: "no-cache", credentials: "same-origin" }), "./"));
     return;
   }
+  if (req.mode === "navigate") return; // other pages on the website, such as a preview, are not the app
   if (path === "version.txt" || path === "added-parts.json") {
     e.respondWith(networkFirst(e, req, "./" + path));
     return;
