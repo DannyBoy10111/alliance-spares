@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Alliance Service and Spares",
+  "short_name": "Alliance Spares",
+  "description": "Choose spare parts for Agilent, Leco and Eltra lab instruments, ask for maintenance or repair, and send your order to Alliance Scientific.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f8fb",
+  "theme_color": "#f4f8fb",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
