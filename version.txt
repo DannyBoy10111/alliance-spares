@@ -1,9 +1,9 @@
 app=Alliance Service and Spares
-build=2026120903
-sha256=9990d7ac640d69a1465382338d97e1488ace81629adba20d7c0b73e985ad0895
-size=1127720
+build=2026120904
+sha256=789972df2846877c2133fbc59d86c5a8baddaa7b5fb7b18e8e5dbd3212e1d6cc
+size=1126865
 android=10
 android-name=1.9
 windows=1.0.9
-published=2026-12-09T20:26Z
-sig=c6TX0SMa4UG+7srTZFMR+NlDC8Zllu/Fq98rBfmpOE8VKeel0dgVnjXxAF6oZTWa7N0TzJNwEuAvRKNm1T8Nzw==
+published=2026-12-09T20:48Z
+sig=zi2luegCJVcisji39oYxuvBTB575Zr2ltGKPhT0GslGY3ZgT0GxtXTgiByoWQgY2kScYVk0s1h9iFTRy9bVpxA==
