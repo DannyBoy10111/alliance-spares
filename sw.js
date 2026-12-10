@@ -1,6 +1,6 @@
 // Alliance Service and Spares: works offline and picks up updates.
 // tools/publish.py sets VERSION to the page's build number on every update.
-const VERSION = "2026121002";
+const VERSION = "2026121005";
 const CACHE = "alliance-spares-" + VERSION;
 const CORE = ["./", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/maskable-512.png"];
 const WAIT = 6000; // after this many ms without an answer, use the saved copy and keep loading in the background
